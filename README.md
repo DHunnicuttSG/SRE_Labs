@@ -13,14 +13,14 @@ Hands-on labs for Linux administration, site reliability engineering, containeri
 | Linux Networking | Inspect interfaces, routes, DNS, connectivity, and a local HTTP service. | [Lab guide](Linux_Networking_Lab/README.md) |
 | System Info and Processes | Collect system resource information and inspect and manage a test process. | [Lab guide](System_Info_And_Processes_Lab/README.md) |
 | Linux Permissions | Practice changing permissions on files and directories. | [Lab guide](Permissions_Lab/README.md) |
-| User/Group Admin | Practice Linux user and group administration, shared-directory permissions, setgid, and umask. | [Lab guide - check](User_Group_Admin_Lab/README.md) |
-| Redirection and Pipes | Practice Bash input/output redirection, and pipelines. | [Lab guide - Not Tested](Redirection_Pipes_Lab/README.md) |
-| Linux Hard and Soft Links | Diagnose inode identity, hard-link counts, symlink targets, and safe link cleanup. | [Lab guide - Not Tested](Hard_Soft_Links_Lab/README.md) |
-| Systemctl & Journalctl | Practice using systemctl and journalctl to diagnose failed services, inspect unit configuration, and investigate relevant logs  | [Lab guide - Not Tested](systemctl_Lab/README.md) |
-| Linux Environment Variables | Practice inspecting and safely managing Linux environment variables  | [Lab guide - Not Tested](Linux_Environment_Variables_Lab/README.md)  |
-| Linux Cron Jobs | Schedule and troubleshoot Linux cron jobs, verify one-minute execution, and inspect job output on a Linux host or EC2 instance. | [Lab guide - Not Tested](Linux_Cron_Lab/README.md) |
-| Linux Aliases / Shortcuts | Build Bash aliases and reusable functions for safe production-support triage. | [Lab guide - Not Tested](Alias_Lab/README.md) |
-| Linux Find | Search files by name, type, size, age, and permissions with `find`, and compare live searches with `locate`. | [Lab guide - Not Tested](Linux_Find_Lab/README.md) |
+| User/Group Admin | Practice Linux user and group administration, shared-directory permissions, setgid, and umask. | [Lab guide](User_Group_Admin_Lab/README.md) |
+| Redirection and Pipes | Practice Bash input/output redirection, and pipelines. | [Lab guide](Redirection_Pipes_Lab/README.md) |
+| Linux Hard and Soft Links | Diagnose inode identity, hard-link counts, symlink targets, and safe link cleanup. | [Lab guide](Hard_Soft_Links_Lab/README.md) |
+| Systemctl & Journalctl | Practice using systemctl and journalctl to diagnose failed services, inspect unit configuration, and investigate relevant logs  | [Lab guide](systemctl_Lab/README.md) |
+| Linux Environment Variables | Practice inspecting and safely managing Linux environment variables  | [Lab guide](Linux_Environment_Variables_Lab/README.md)  |
+| Linux Cron Jobs | Schedule and troubleshoot Linux cron jobs, verify one-minute execution, and inspect job output on a Linux host or EC2 instance. | [Lab guide](Linux_Cron_Lab/README.md) |
+| Linux Aliases / Shortcuts | Build Bash aliases and reusable functions for safe production-support triage. | [Lab guide](Alias_Lab/README.md) |
+| Linux Find | Search files by name, type, size, age, and permissions with `find`, and compare live searches with `locate`. | [Lab guide](Linux_Find_Lab/README.md) |
 | Python Automation Health Check | Write a Python script to measure disk and memory utilization, test URL latency and timeouts, check an API endpoint, and query SQLite. | [Lab guide](Automation_Lab/README.md) |
 | SQL | Practice  | planning |
 

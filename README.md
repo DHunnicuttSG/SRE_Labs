@@ -21,8 +21,10 @@ Hands-on labs for Linux administration, site reliability engineering, containeri
 | Linux Cron Jobs | Schedule and troubleshoot Linux cron jobs, verify one-minute execution, and inspect job output on a Linux host or EC2 instance. | [Lab guide](Linux_Cron_Lab/README.md) |
 | Linux Aliases / Shortcuts | Build Bash aliases and reusable functions for safe production-support triage. | [Lab guide](Alias_Lab/README.md) |
 | Linux Find | Search files by name, type, size, age, and permissions with `find`, and compare live searches with `locate`. | [Lab guide](Linux_Find_Lab/README.md) |
-| Python Automation Health Check | Write a Python script to measure disk and memory utilization, test URL latency and timeouts, check an API endpoint, and query SQLite. | [Lab guide](Automation_Lab/README.md) |
+| Python Automation Health Check | Write a Python script to measure disk and memory utilization, test URL latency and timeouts, check an API endpoint, and query SQLite. | [Lab guide](Automation_lab/README.md) |
 | SQL | Practice  | planning |
+
+
 
 <!-- | Docker SRE | Explore ticketing and inventory apps alongside Prometheus, Grafana, Loki, Alloy, and Alertmanager. | [Lab guide](Docker_lab/README.md) |
 | AWS Terraform | Provision AWS infrastructure with Terraform. | [Build guide](AWS_TF_Lab/How_To_Build_Lab.md) | -->
